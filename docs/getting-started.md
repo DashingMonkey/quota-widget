@@ -9,7 +9,7 @@
 3. 选择服务商并填写相应凭证。API Key、控制台 Cookie 或本机登录凭证的区别见[供应商配置](providers/README.md)。点击 **确认** 后自动保存并开始查询。
 4. 将鼠标移到悬浮窗上查看详细额度；在 **设置 → 通用** 中调整排列、置顶和透明度，使用设置窗口右上角的主题按钮切换明暗外观。
 
-也可以下载源码后双击 `build.bat` 自行编译，无需安装 Visual Studio，详见[参与开发](development.md)。
+也可以下载源码后自行编译，无需安装 Visual Studio：用 .NET Framework 自带的 `csc.exe` 一条命令即可生成 `QuotaWidget.exe`，详见[参与开发](development.md)。
 
 ## 常用操作
 

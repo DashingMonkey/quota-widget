@@ -5,9 +5,8 @@
 bin/
 obj/
 
-# 构建脚本：忽略其他 bat，但保留随仓库分发的 build.bat（README 引用了它）
+# 构建脚本
 *.bat
-!build.bat
 
 # 临时文件
 *.tmp

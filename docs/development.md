@@ -4,16 +4,23 @@
 
 项目使用 C# 与 WinForms，主程序为单文件源码，无第三方运行库依赖。
 
+直接调用 .NET Framework 自带的 `csc.exe` 编译即可，无需安装 Visual Studio：
+
 ```powershell
-.\build.bat
+$csc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+& $csc /nologo /utf8output /target:winexe /optimize+ `
+  /win32icon:QuotaWidget.ico /win32manifest:app.manifest `
+  /out:QuotaWidget.exe QuotaWidget.cs `
+  /r:System.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll `
+  /r:System.Web.Extensions.dll /r:System.Security.dll
 ```
 
-构建脚本调用 .NET Framework 自带的 `csc.exe`，在仓库根目录生成 `QuotaWidget.exe`。如果程序正在运行，脚本会先关闭旧实例，编译成功后重新启动。
+产物为仓库根目录的 `QuotaWidget.exe`。`csc.exe` 无法覆盖正在运行的 exe，编译前先退出程序，编译完成后双击 `QuotaWidget.exe` 即可启动。
 
 | 文件 / 目录 | 用途 |
 | --- | --- |
 | [QuotaWidget.cs](../QuotaWidget.cs) | 窗口、供应商查询、配置存储与自定义接口 |
-| [build.bat](../build.bat) | 本地编译脚本 |
+| [app.manifest](../app.manifest) | DPI 感知与 Windows 版本兼容声明 |
 | [assets/brands](../assets/brands/README.md) | 品牌 SVG、明暗主题变体与官方来源说明 |
 | [tests](../tests) | 解析、界面行为与本地模拟接口测试 |
 
