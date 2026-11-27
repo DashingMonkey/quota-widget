@@ -4,7 +4,7 @@
 
 需要 Windows 与 .NET Framework 4.x。使用 Cookie「自动获取」时，还需要安装 Microsoft Edge 或 Google Chrome。
 
-1. 从 [Gitee 发布页](https://gitee.com/dashingmonkey/quota-widget/releases/latest) 或 [GitHub 发布页](https://github.com/DashingMonkey/quota-widget/releases/latest) 下载 `QuotaWidget.exe`，双击运行，无需安装。
+1. 从 [Gitee 发布页](https://github.com/DashingMonkey/quota-widget/releases/latest) 或 [GitHub 发布页](https://github.com/DashingMonkey/quota-widget/releases/latest) 下载 `QuotaWidget.exe`，双击运行，无需安装。
 2. 首次启动后，悬浮窗位于主屏顶部中央。右键悬浮窗或系统托盘图标，打开 **设置 → 供应商 → ＋ 添加供应商**。
 3. 选择服务商并填写相应凭证。API Key、控制台 Cookie 或本机登录凭证的区别见[供应商配置](providers/README.md)。点击 **确认** 后自动保存并开始查询。
 4. 将鼠标移到悬浮窗上查看详细额度；在 **设置 → 通用** 中调整排列、置顶和透明度，使用设置窗口右上角的主题按钮切换明暗外观。

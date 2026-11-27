@@ -39,7 +39,7 @@ powershell -File tests\Run-AliyunTests.ps1
 
 </details>
 
-欢迎通过 [Gitee Issues](https://gitee.com/dashingmonkey/quota-widget/issues) 反馈问题或建议。反馈时请提供程序版本、供应商类型、复现步骤与错误提示，并移除敏感信息。
+欢迎通过 [Gitee Issues](https://github.com/DashingMonkey/quota-widget/issues) 反馈问题或建议。反馈时请提供程序版本、供应商类型、复现步骤与错误提示，并移除敏感信息。
 
 ## 更新文档截图
 
